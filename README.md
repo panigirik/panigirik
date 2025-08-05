@@ -1,4 +1,4 @@
-👨‍💻 Junior .NET Dev
+.NET Dev
 
 
 # 💻 Tech Stack:
