@@ -1,6 +1,4 @@
-# .NET Backend Developer
-
-Backend developer
+# .NET(web3) Developer
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
